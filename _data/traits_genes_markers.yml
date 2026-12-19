@@ -1,6 +1,11 @@
 ---
 -
   category: "Traits-Genes-Markers"
+  name: "50 Breeding Traits Survey"
+  trait_contents_date: 2026-12-18
+  trait_filename: "survey_peanut_50_traits_MAS_citations.html"
+-
+  category: "Traits-Genes-Markers"
   name: "Flowering time"
   trait_contents_date: 2025-05-07
   trait_filename: "PeanutFloweringTimeGenes.html"

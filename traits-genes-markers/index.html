@@ -29,8 +29,15 @@ tools_menu: true
  <span style="font-weight: bold;">
    <a href="#" onclick="document.getElementById('metadata').innerHTML = 'Content created on {{ trait.trait_contents_date }}:'; 
                loadContent('{{ trait.trait_filename }}'); return false;"> "{{ trait.name  }}" </a> 
-   (<a href="#" onclick="document.getElementById('metadata').innerHTML = 'Content created on {{ trait.marker_contents_date }}:'; 
-               loadContent('{{ trait.marker_filename }}'); return false;">Markers</a>)&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+   {% if trait.marker_filename %}
+   (<a href="#" onclick="document.getElementById('metadata').innerHTML = 'Content created on {{ trait.marker_contents_date }}:';
+               loadContent('{{ trait.marker_filename }}'); return false;">Markers</a>)
+   {% endif %}
+   &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+   <!--
+   (<a href="#" onclick="document.getElementById('metadata').innerHTML = 'Content created on {{ trait.marker_contents_date }}:';
+               loadContent('{{ trait.marker_filename }}'); return false;">Markers</a>)
+   -->
  </span>
 {% endfor %}
 {% endif %}
