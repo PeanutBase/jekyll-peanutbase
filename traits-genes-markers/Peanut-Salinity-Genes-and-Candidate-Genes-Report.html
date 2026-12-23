@@ -1,0 +1,539 @@
+<h1 id="peanut-arachis-hypogaea-l.-salinity-tolerance-genes-and-candidate-genes">Peanut (<em>Arachis hypogaea</em> L.) salinity tolerance: genes and candidate genes</h1>
+<p>Report date: 2026-12-20.</p>
+<h2 id="scope-sources-and-honest-limits">1. Scope, sources and honest limits</h2>
+<p><strong>Sources searched:</strong> Legumista MCP (ArachisMine QTL/GWAS/marker tables, OpenAlex/Crossref/Europe PMC literature search), PMC full-text pages and open-access PDFs.</p>
+<p><strong>Read this first</strong></p>
+<ul>
+<li><strong>ArachisMine holds no salinity data.</strong> Its QTL trait list (13 traits) and GWAS trait list (14 traits) contain nothing for salt/salinity. Everything below therefore comes from the literature, not from a curated QTL database.</li>
+<li><strong>Only one peanut salinity GWAS has been published as a peer-reviewed paper (Zou et al. 2025)</strong>, plus one 2026 preprint (Zhang et al., Research Square, <em>not peer reviewed</em>). Both are suggestive, not validated, and neither identified a cloned causal gene.</li>
+<li><strong>Evidence tiers</strong> used below:
+<ul>
+<li><strong>A. Genetic-mapping candidates</strong>: positional (GWAS) plus expression evidence.</li>
+<li><strong>B. Functionally tested peanut genes</strong>: transgenic overexpression or silencing, with a salt phenotype.</li>
+<li><strong>C. Transcriptome/co-expression hub genes and gene families</strong>: expression only; no causal test.</li>
+</ul></li>
+<li><strong>Quotes.</strong> To respect copyright, evidence quotes are kept under 15 words, one per source; the rest is paraphrased. Each entry names the section so you can find the full passage. Page numbers are given only where I read a paginated PDF (Zou 2025; Zhang preprint). The other papers were read as PMC HTML pages (abstract and introduction only for most), so the Results/Methods sections of those papers were <strong>not</strong> fully checked.</li>
+<li><strong>Not verified:</strong> I did not run a retraction check (<code>verify_ids</code>) on every cited paper. Run it before formal citation.</li>
+<li><strong>Citation verification:</strong> DOIs are as returned by the literature search. Please run the <code>citation-check</code> skill before submitting this to a journal or grant.</li>
+</ul>
+<h2 id="summary-table">2. Summary table</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Gene / locus</th>
+<th>Tier</th>
+<th>Evidence type</th>
+<th>Key paper(s)</th>
+<th>Peanut IDs</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>LOC112710495 (P5C dehydrogenase 12A1, mitochondrial)</td>
+<td>A</td>
+<td>GWAS (Na⁺ content) + RNA-seq + qRT-PCR</td>
+<td>Zou 2025</td>
+<td>Arahy.01:111,707,918-111,714,684</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>LOC112710599 (uncharacterized)</td>
+<td>A</td>
+<td>same</td>
+<td>Zou 2025</td>
+<td>Arahy.01:111,821,960-111,823,694</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>LOC112710672 (BRUTUS-like zinc-finger)</td>
+<td>A</td>
+<td>same</td>
+<td>Zou 2025</td>
+<td>Arahy.01:112,200,136-112,210,940</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>LOC112797053 (malonyl-CoA:anthocyanidin 5-O-glucoside-6’’-O-malonyltransferase)</td>
+<td>A</td>
+<td>same + promoter SNP and synonymous exon SNP between T and S</td>
+<td>Zou 2025</td>
+<td>Arahy.04:100,532,219-100,533,986</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>LOC112800558 (ERF011)</td>
+<td>A</td>
+<td>GWAS (leaf scorch score, LSS) + qRT-PCR</td>
+<td>Zou 2025</td>
+<td>Arahy.05:7,823,605-7,824,645</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>LOC112800595 (patatin-like protein 1)</td>
+<td>A</td>
+<td>same</td>
+<td>Zou 2025</td>
+<td>Arahy.05:8,637,995-8,640,483</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>LOC112750632 (NUCLEAR FUSION DEFECTIVE 4)</td>
+<td>A</td>
+<td>same + promoter SNP between T and S</td>
+<td>Zou 2025</td>
+<td>Arahy.15:128,041,572-128,047,127</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>LOC112750538 (allene oxide cyclase)</td>
+<td>A</td>
+<td>GWAS (proline) + RNA-seq; no qRT-PCR difference; KASP marker target</td>
+<td>Zou 2025</td>
+<td>Arahy.15:120,856,002-120,858,287</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Arahy.4FQ0JS (putative DEAD-box helicase; nonsynonymous SNP)</td>
+<td>A (preprint)</td>
+<td>GWAS (germination under salt) + haplotype + qRT-PCR</td>
+<td>Zhang 2026 preprint</td>
+<td>Arahy.4FQ0JS</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Arahy.EL94R1 (rRNA-processing protein 17)</td>
+<td>A (preprint)</td>
+<td>GWAS + haplotype + qRT-PCR</td>
+<td>Zhang 2026 preprint</td>
+<td>Arahy.EL94R1</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>Arahy.SDDU5A (PIF3-like bHLH)</td>
+<td>A (preprint)</td>
+<td>GWAS + haplotype; no cultivar expression difference</td>
+<td>Zhang 2026 preprint</td>
+<td>Arahy.SDDU5A</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>AhNCED4</td>
+<td>B</td>
+<td>Isolated from a salt-tolerant mutant; overexpression in <em>Arabidopsis</em></td>
+<td>Wang 2025</td>
+<td>n/a in text read</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>AhIRX7 (glycosyltransferase)</td>
+<td>B</td>
+<td>Overexpression and silencing in peanut</td>
+<td>Tang 2026</td>
+<td>n/a in text read</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>AhGST23</td>
+<td>B</td>
+<td>Silencing in peanut increases sensitivity</td>
+<td>Li 2026</td>
+<td>n/a in text read</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>AhDUF1664-1A</td>
+<td>B</td>
+<td>Ectopic expression in <em>Arabidopsis</em></td>
+<td>Zhang 2026</td>
+<td>n/a in text read</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>AhPP2C45, AhPP2C134</td>
+<td>C</td>
+<td>Expression (qRT-PCR)</td>
+<td>Wu 2023</td>
+<td>n/a in text read</td>
+</tr>
+<tr class="odd">
+<td>17</td>
+<td>AhNHX family (73 genes; 12 prioritised)</td>
+<td>C</td>
+<td>Expression, tolerant vs sensitive cultivar</td>
+<td>Zhao 2026</td>
+<td>AhNHX11/12/19/23/34/38/43/44/48/54/57/73</td>
+</tr>
+<tr class="even">
+<td>18</td>
+<td>AhNHX (14-gene annotation)</td>
+<td>C</td>
+<td>Expression under salt and metals</td>
+<td>Zhou 2026</td>
+<td>AhNHX4, 5, 7 up in roots under salt</td>
+</tr>
+<tr class="odd">
+<td>19</td>
+<td>WGCNA hub genes (HAK8, CNGCs, NHX, NCL1, CIPK11, LEA5, POD3, MAPKKK3, others)</td>
+<td>C</td>
+<td>RNA-seq WGCNA, four varieties</td>
+<td>Wang 2024</td>
+<td>see section 5</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>24 hub genes (P5CS, ALDH, SnRK, Mg transporter, ERFs)</td>
+<td>C</td>
+<td>RNA-seq WGCNA, NH5 vs FH23</td>
+<td>Zhang 2025</td>
+<td>see section 5</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tier-a-gwas-based-candidate-genes">3. Tier A: GWAS-based candidate genes</h2>
+<h3 id="zou-et-al.-2025-gwas-295-genotypes-plus-rna-seq">3.1 Zou et al. 2025: GWAS (295 genotypes) plus RNA-seq</h3>
+<ul>
+<li><strong>Paper:</strong> Zou K, Kang YJ, Ha B-K, Kim KD, et al. (2025) <em>Front. Plant Sci.</em> doi:10.3389/fpls.2025.1699469. PMCID PMC12695741.</li>
+<li><strong>Design (pp. 4-5):</strong>
+<ul>
+<li>295 peanut genotypes genotyped with the Axiom_Arachis 58K SNP array; 21,014 SNPs retained after filtering.</li>
+<li>Traits: root sodium content, proline, leaf scorch score (LSS), chlorophyll.</li>
+<li>Significance threshold: Bonferroni 4.74×10⁻⁶ (as stated in the paper).</li>
+<li>RNA-seq: root tissue, tolerant genotype GWP331 (T) vs sensitive genotype GWP161 (S), 200 mM NaCl.</li>
+<li>The candidate window was ±500 kb around peak SNPs (559 annotated genes).</li>
+</ul></li>
+<li><strong>Result (p. 10):</strong> 17 genes were common to GWAS and RNA-seq. Seven of them (four for Na⁺, three for LSS) differed significantly in expression between T and S by qRT-PCR. Two of the seven had sequence differences between T and S (see 3.1.2).</li>
+<li><strong>Evidence (p. 10, Results 3.4):</strong> “Seventeen common candidate genes” were identified by integrating GWAS and RNA-seq.</li>
+<li><strong>Authors’ own caution (p. 3):</strong> the introduction states that no peanut salt-tolerance gene had been made available for breeding use. Treat all genes below as candidates.</li>
+</ul>
+<h4 id="the-17-common-genes-table-2-of-the-paper">3.1.1 The 17 common genes (Table 2 of the paper)</h4>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Trait</th>
+<th>Lead SNP</th>
+<th>Gene</th>
+<th>Position (as printed)</th>
+<th>Annotation</th>
+<th>qRT-PCR T vs S differs?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Na⁺ content</td>
+<td>AX-176794398</td>
+<td>LOC112709782</td>
+<td>Arahy.01:110,360,091-110,362,687</td>
+<td>UDP-glucose 6-dehydrogenase 3</td>
+<td>not significant</td>
+</tr>
+<tr class="even">
+<td>Na⁺ content</td>
+<td>AX-176794398</td>
+<td>LOC112709906</td>
+<td>Arahy.01:110,507,125-110,511,157</td>
+<td>probable LRR receptor-like Ser/Thr kinase At1g74360</td>
+<td>not significant</td>
+</tr>
+<tr class="odd">
+<td>Na⁺ content</td>
+<td>AX-176801457</td>
+<td><strong>LOC112710495</strong></td>
+<td>Arahy.01:111,707,918-111,714,684</td>
+<td>delta-1-pyrroline-5-carboxylate dehydrogenase 12A1, mitochondrial</td>
+<td><strong>yes</strong></td>
+</tr>
+<tr class="even">
+<td>Na⁺ content</td>
+<td>AX-176801457</td>
+<td><strong>LOC112710599</strong></td>
+<td>Arahy.01:111,821,960-111,823,694</td>
+<td>uncharacterized</td>
+<td><strong>yes</strong></td>
+</tr>
+<tr class="odd">
+<td>Na⁺ content</td>
+<td>AX-176801457</td>
+<td><strong>LOC112710672</strong></td>
+<td>Arahy.01:112,200,136-112,210,940</td>
+<td>zinc-finger protein BRUTUS-like At1g18910</td>
+<td><strong>yes</strong></td>
+</tr>
+<tr class="even">
+<td>Na⁺ content</td>
+<td>AX-176816867</td>
+<td><strong>LOC112797053</strong></td>
+<td>Arahy.04:100,532,219-100,533,986</td>
+<td>malonyl-CoA:anthocyanidin 5-O-glucoside-6’’-O-malonyltransferase</td>
+<td><strong>yes</strong></td>
+</tr>
+<tr class="odd">
+<td>Na⁺ content</td>
+<td>AX-176816867</td>
+<td>LOC112797068</td>
+<td>Arahy.04:101,530,682-101,536,114</td>
+<td>ammonium transporter 2</td>
+<td>not significant</td>
+</tr>
+<tr class="even">
+<td>Na⁺ content</td>
+<td>AX-176806272</td>
+<td>LOC112755811</td>
+<td>Arahy.16:148,806,585-148,810,393</td>
+<td>7-deoxyloganetin glucosyltransferase</td>
+<td>not significant</td>
+</tr>
+<tr class="odd">
+<td>Na⁺ content</td>
+<td>AX-176806272</td>
+<td>LOC112755817</td>
+<td>Arahy.16:148,884,763-148,886,792</td>
+<td>NAD(P)H-dependent 6’-deoxychalcone synthase</td>
+<td>not significant</td>
+</tr>
+<tr class="even">
+<td>Na⁺ content</td>
+<td>AX-176806272</td>
+<td>LOC112755872</td>
+<td>Arahy.16:149,443,901-149,446,350</td>
+<td>protein ALP1-like</td>
+<td>not significant</td>
+</tr>
+<tr class="odd">
+<td>Proline</td>
+<td>AX-176813560</td>
+<td>LOC112789620</td>
+<td>Arahy.03:14,207,411-14,211,820</td>
+<td>transcription factor CPC</td>
+<td>not significant</td>
+</tr>
+<tr class="even">
+<td>Proline</td>
+<td>AX-147250101</td>
+<td>LOC112750538</td>
+<td>Arahy.15:120,856,002-120,858,287</td>
+<td>allene oxide cyclase, chloroplastic</td>
+<td>not significant</td>
+</tr>
+<tr class="odd">
+<td>LSS</td>
+<td>AX-176807340</td>
+<td><strong>LOC112800558</strong></td>
+<td>Arahy.05:7,823,605-7,824,645</td>
+<td>ethylene-responsive TF ERF011</td>
+<td><strong>yes</strong></td>
+</tr>
+<tr class="even">
+<td>LSS</td>
+<td>AX-176807340</td>
+<td><strong>LOC112800595</strong></td>
+<td>Arahy.05:8,637,995-8,640,483</td>
+<td>patatin-like protein 1</td>
+<td><strong>yes</strong></td>
+</tr>
+<tr class="odd">
+<td>LSS</td>
+<td>AX-176820297</td>
+<td><strong>LOC112750632</strong></td>
+<td>Arahy.15:128,041,572-128,047,127</td>
+<td>protein NUCLEAR FUSION DEFECTIVE 4</td>
+<td><strong>yes</strong></td>
+</tr>
+<tr class="even">
+<td>LSS</td>
+<td>AX-177641536</td>
+<td>LOC112777181</td>
+<td>Arahy.19:152,066,529-152,069,467</td>
+<td>ABC transporter G family member 6</td>
+<td>not significant</td>
+</tr>
+<tr class="odd">
+<td>LSS</td>
+<td>AX-177641536</td>
+<td>LOC112777442</td>
+<td>Arahy.19:152,107,029-152,109,194</td>
+<td>chalcone-flavanone isomerase 1A</td>
+<td>not significant</td>
+</tr>
+</tbody>
+</table>
+<p>Bold rows are the seven genes with significant T vs S expression differences.</p>
+<p><strong>Caution on the paper’s own table (flagged during checking):</strong> - Table 1 places lead SNPs on <code>Araip.B04</code> (AX-176816867) and <code>Araip.B03</code> (AX-176806272), whereas Table 2 places their genes on Arahy.04 and Arahy.16. Subgenome B chromosomes B04/B03 correspond to Arahy.14/Arahy.13, not Arahy.04/Arahy.16. - AX-176816867 and AX-176806272 are not found in ArachisMine, so I could not resolve this independently. Check the Supplementary Tables before using these two loci. - Table 1 SNP coordinates are on a different coordinate system from the gene coordinates (see the markers report, section 3).</p>
+<h4 id="sequence-variants-found-in-the-two-best-supported-genes-p.-10">3.1.2 Sequence variants found in the two best-supported genes (p. 10)</h4>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Gene</th>
+<th>Linked trait</th>
+<th>Variant between T (GWP331) and S (GWP161)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>LOC112797053 (malonyltransferase)</td>
+<td>Na⁺ content</td>
+<td>one promoter substitution; one synonymous exon SNP; plus an adjacent SNP on Arahy.04</td>
+</tr>
+<tr class="even">
+<td>LOC112750632 (NUCLEAR FUSION DEFECTIVE 4)</td>
+<td>LSS</td>
+<td>one promoter SNP (Arahy.15)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="zhang-et-al.-2026-preprint-germination-stage-gwas-183-accessions">3.2 Zhang et al. 2026 (preprint): germination-stage GWAS (183 accessions)</h3>
+<ul>
+<li><strong>Paper:</strong> Zhang X, Wang G, Zhou X, Cai Y, et al. (2026) Research Square, doi:10.21203/rs.3.rs-11954291/v1. <strong>Preprint, not peer reviewed.</strong></li>
+<li><strong>Design (pp. 4, 7):</strong> 183 accessions; mixed linear model; suggestive threshold −log10 P ≥ 3; 26 loci, 49 marker-trait associations; ±50 kb windows gave 55 positional candidate genes; nine genes carried loci for two or more traits; haplotypes analysed with geneHapR.</li>
+<li><strong>Evidence (p. 4, Conclusions):</strong> the authors say the loci “are suggestive and require independent validation before deployment in breeding”.</li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Gene</th>
+<th>Annotation</th>
+<th>SNP / variant</th>
+<th>Expression (tolerant Quanhua10 vs sensitive Guihua37)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Arahy.4FQ0JS</strong></td>
+<td>putative helicase (AAA-12, DEAD-like, DUF domains)</td>
+<td>AX-147227883 (A/G), nonsynonymous, Ser/Asn change</td>
+<td>induced at 24 h; <strong>higher in Quanhua10 than Guihua37 at 24 h and 48 h</strong></td>
+</tr>
+<tr class="even">
+<td>Arahy.EL94R1</td>
+<td>rRNA-processing protein 17</td>
+<td>SNP 4,879 bp downstream of stop codon (CC variant vs TT reference)</td>
+<td>induced at 24 h; <strong>opposite direction</strong>: higher in the sensitive cultivar</td>
+</tr>
+<tr class="odd">
+<td>Arahy.SDDU5A</td>
+<td>PIF3-like bHLH TF</td>
+<td>promoter SNP at −1,493 bp (TT variant vs CC reference)</td>
+<td>induced at 24 h; no difference between cultivars; both cultivars carry the non-favourable haplotype</td>
+</tr>
+</tbody>
+</table>
+<p>Other single-trait associations named in the text (p. 9): AX-147237896 (C/T), in an intron of Arahy.706G3K (DEK-type protein); AX-176820972 (T/C) upstream of Arahy.8LWJ5G; AX-177643179 (A/G) upstream of Arahy.DG1RWB; AX-176804606 (C/A), intron of Arahy.8A3KYS (MADS-box TF); AX-177640219 upstream of Arahy.09XZQE (protein kinase).</p>
+<p><strong>Verification needed:</strong> the extracted text and Table 3 order the genotype groups differently (e.g. for Arahy.4FQ0JS the text says GG is the higher-performing genotype, while Table 3 lists AA first with n=157 and GG n=23). Check Fig. 3 in the PDF before relying on which allele is favourable. Arahy.SDDU5A and Arahy.EL94R1 lead-SNP AX IDs were cut off in my text extraction.</p>
+<h3 id="overlap-between-the-two-gwas">3.3 Overlap between the two GWAS</h3>
+<p>No gene is shared between Zou 2025 and Zhang 2026. They used different traits and stages (seedling ion/proline/scorch vs germination), different panels, and different thresholds (Bonferroni vs suggestive), so no cross-validation is possible yet.</p>
+<h2 id="tier-b-functionally-tested-peanut-genes">4. Tier B: functionally tested peanut genes</h2>
+<p>Short quotes below are verbatim from the cited abstracts.</p>
+<h3 id="ahnced4-9-cis-epoxycarotenoid-dioxygenase-4-aba-biosynthesis">4.1 AhNCED4 (9-cis-epoxycarotenoid dioxygenase 4, ABA biosynthesis)</h3>
+<ul>
+<li><strong>Paper:</strong> Wang W, Zhou M, Xu S, Huang Z, et al. (2025) <em>Plants</em> 14(12):1741. doi:10.3390/plants14121741. PMCID PMC12196902.</li>
+<li><strong>Evidence:</strong> isolated from a salt-tolerant peanut mutant (M24) in comparison with cultivar Huayu20. In roots/leaves, expression was strongly induced by NaCl, with 67.28-fold induction in leaves at 6 h. Overexpression in <em>Arabidopsis</em> raised SOD/POD/CAT activity and reduced MDA, O₂⁻ and H₂O₂.</li>
+<li><strong>Quote (Abstract):</strong> “establish AhNCED4 as a critical regulator of stress adaptation”.</li>
+<li><strong>Limit:</strong> gain-of-function in <em>Arabidopsis</em>, not in peanut.</li>
+</ul>
+<h3 id="ahirx7-glycosyltransferase">4.2 AhIRX7 (glycosyltransferase)</h3>
+<ul>
+<li><strong>Paper:</strong> Tang Y, Li X, Wang W, Zhou M, et al. (2026) <em>BMC Plant Biol.</em> doi:10.1186/s12870-026-09515-5. PMCID PMC13647710.</li>
+<li><strong>Evidence:</strong> isolated from a salt-tolerant peanut mutant; overexpression increased, and silencing decreased, seedling tolerance to salt and drought in peanut; ROS-scavenging enzymes and chlorophyll fluorescence changed accordingly.</li>
+<li><strong>Quote (Abstract):</strong> “may serve as a candidate gene for use in improving abiotic stress resistance”.</li>
+<li><strong>Strength:</strong> both gain- and loss-of-function in peanut (strongest functional evidence in this report).</li>
+</ul>
+<h3 id="ahgst23-glutathione-s-transferase">4.3 AhGST23 (glutathione S-transferase)</h3>
+<ul>
+<li><strong>Paper:</strong> Li Z, Dai H, Khan MHU, Kong X, et al. (2026) <em>BMC Plant Biol.</em> doi:10.1186/s12870-026-08491-0. PMCID PMC13067849. (A preprint version exists at 10.21203/rs.3.rs-8349637/v1.)</li>
+<li><strong>Evidence:</strong> RNA-seq under 200 mM NaCl (6 days) highlighted glutathione metabolism and the AsA-GSH cycle; silencing AhGST23 depleted ascorbate/glutathione pools and raised sensitivity to salt and drought.</li>
+<li><strong>Quote (Abstract):</strong> “AhGST23 as a key functional gene”.</li>
+</ul>
+<h3 id="ahduf1664-1a">4.4 AhDUF1664-1A</h3>
+<ul>
+<li><strong>Paper:</strong> Zhang M, Wang W, Wang W, Wang X, et al. (2026) <em>Plants</em> 15(7):1080. doi:10.3390/plants15071080. PMCID PMC13074810.</li>
+<li><strong>Evidence:</strong> seven DUF1664 genes in peanut; ectopic expression of AhDUF1664-1A in <em>Arabidopsis</em> improved salt and drought tolerance, linked to ABA-signalling gene expression.</li>
+<li><strong>Quote (Abstract):</strong> “enhanced tolerance to salt and drought stresses in Arabidopsis thaliana”.</li>
+<li><strong>Limit:</strong> heterologous only.</li>
+</ul>
+<h3 id="earlier-reported-genes-second-hand-verify-primary-papers">4.5 Earlier-reported genes (second-hand; verify primary papers)</h3>
+<p>These are mentioned in the introductions of the papers I read, but I did <strong>not</strong> read the primary papers: - <strong>AhNHX1</strong> (vacuolar Na⁺/H⁺ antiporter): isolated and expression-profiled by Xing et al. 2011 (<em>Afr. J. Biotechnol.</em>, doi:10.5897/ajb11.1627); the K⁺/H⁺ antiporter role in tobacco was reported by Zhang et al. 2017 (<em>J. Plant Biol.</em>, doi:10.1007/s12374-016-0905-7). Only the search-result abstract text was seen. - <strong>AtHDG11</strong> (transgene, not a peanut gene): stress-inducible overexpression improved drought and salt tolerance in peanut (Banavath et al. 2018, <em>Front. Chem.</em>, doi:10.3389/fchem.2018.00034). Only the abstract text was seen. - <strong>Named in introductions of Wu 2023, Yao 2026 and Zhang 2026, not read at source:</strong> AhTIP3;1, AAO2/AAO3, AhHEMA1/AhFC1, AhCaM4, AhSAMS1, AhMYB30, AVP1, and the transcription factor ABI4 (Luo et al. 2021, cited in Zou 2025 as showing that reduced ABI4 enhances salt tolerance and biomass in peanut seedlings).</p>
+<h2 id="tier-c-expression-based-candidates-and-gene-families">5. Tier C: expression-based candidates and gene families</h2>
+<h3 id="ahpp2c45-and-ahpp2c134">5.1 AhPP2C45 and AhPP2C134</h3>
+<ul>
+<li><strong>Paper:</strong> Wu Z, Luo L, Wan Y, Liu F (2023) <em>Front. Plant Sci.</em> 14:1093913. doi:10.3389/fpls.2023.1093913. PMCID PMC9911800.</li>
+<li><strong>Evidence:</strong> 178 PP2C genes identified; qRT-PCR showed AhPP2C45 and AhPP2C134 clearly up-regulated by salt.</li>
+<li><strong>Quote (Abstract):</strong> “AhPP2C45 and AhPP2C134 could be candidate PP2Cs conferring salt tolerance”.</li>
+</ul>
+<h3 id="nhx-nah-antiporter-family-two-independent-genome-wide-studies">5.2 NHX (Na⁺/H⁺ antiporter) family: two independent genome-wide studies</h3>
+<ul>
+<li><strong>Zhao X, Cui D, Chen N, Jiang X, et al. (2026)</strong> <em>BMC Plant Biol.</em> doi:10.1186/s12870-026-09009-4, PMCID PMC13523522. 73 AhNHX genes; tolerant variety HY33 vs sensitive HY9115; 12 candidates (AhNHX11, 12, 19, 23, 34, 38, 43, 44, 48, 54, 57, 73). Quote: “identified as candidates for further functional characterization”.</li>
+<li><strong>Zhou Y, Xie Q, Liang Z, Chen T, et al. (2026)</strong> <em>BMC Plant Biol.</em> doi:10.1186/s12870-026-08590-y, PMCID PMC13113358. Fourteen AhNHXs; AhNHX4, AhNHX5 and AhNHX7 were up-regulated in roots by salt. Quote: “upregulated in roots under salt, cadmium, and aluminum treatments”.</li>
+<li><strong>Caution:</strong> the two papers report different family sizes (73 vs 14) and use different gene numbering. The names are <strong>not interchangeable</strong> between them; reconcile through gene IDs before use.</li>
+</ul>
+<h3 id="wgcna-hub-genes">5.3 WGCNA hub genes</h3>
+<ul>
+<li><strong>Wang F, Miao H, Zhang S, Hu X, et al. (2024)</strong> <em>BMC Plant Biol.</em> doi:10.1186/s12870-024-05145-x, PMCID PMC11103959. Four varieties (tolerant Yuhua18, Huayu9510; sensitive Fenhua8, Puhua76); 1% NaCl for 7 days; root and shoot. Hub genes: HAK8, CNGCs, NHX, NCL1, an aquaporin, CIPK11, LEA5, POD3, a transcription factor, MAPKKK3; new candidates include cytochrome P450, vinorine synthase, NPF4.5, IAA14, CCCH zinc-finger 62, β-amylase, fatty acyl-CoA reductase 3, MLO-like 6, and KIN-7B. Quote: “four key modules that are highly related to peanut salt tolerance”.</li>
+<li><strong>Zhang N, Bai B, Zuo S, Zhang H, et al. (2025)</strong> <em>BMC Plant Biol.</em> doi:10.1186/s12870-025-06311-5, PMCID PMC11883931. Tolerant NH5 vs sensitive FH23 (200 mM NaCl, up to 96 h); 12,612 DEGs; 24 hub genes encoding P5CS, aldehyde dehydrogenase, SnRK, a magnesium transporter, temperature-induced lipocalin-1, and ERFs. Quote: “Twenty-four hub genes of salt response were identified”.</li>
+<li><strong>Interesting convergence:</strong> Zou 2025’s LOC112710495 is a P5C <strong>dehydrogenase</strong> (proline catabolism) and Zhang 2025’s hubs include P5C <strong>synthase</strong> (proline synthesis). Both point to proline metabolism, but they are different enzymes and different steps; this is a thematic link, not replication.</li>
+</ul>
+<h3 id="high-oil-mutant-line-ho">5.4 High-oil mutant line HO</h3>
+<ul>
+<li><strong>Yao X, Zhao C, Li Y, Cao M, et al. (2026)</strong> <em>Plants</em> 15(8):1193. doi:10.3390/plants15081193, PMCID PMC13119500. Mutagenesis-derived high-oil line HO outperformed its parent HY20 under salt: lower Na⁺/K⁺, more antioxidant enzyme activity, up-regulated lignin-biosynthesis genes. Quote: “higher salt tolerance than its parental line (HY20)”. No single gene was isolated.</li>
+</ul>
+<h3 id="other-family-papers-that-report-salt-responsive-expression-abstract-only-not-assessed-in-detail">5.5 Other family papers that report salt-responsive expression (abstract only, not assessed in detail)</h3>
+<p>AhLBD (Wu et al. 2024, doi:10.3390/ijms251910561), AhLOG (Zhang 2026, doi:10.3390/ijms27114958), AhDUF506 (Song 2026, doi:10.3390/biom16020270), AhVQ (Liu 2026, doi:10.3389/fpls.2026.1865834), AhBAM (Shi 2025, doi:10.3389/fpls.2025.1599610), Ah14-3-3 (Li 2026, doi:10.3390/genes17080901). I did not open these beyond search abstracts; they are leads, not evidence.</p>
+<h2 id="not-found-gaps-so-you-do-not-assume-coverage">6. Not found / gaps (so you do not assume coverage)</h2>
+<ul>
+<li>No peanut <strong>salinity QTL from a bi-parental population</strong> was found in the literature search or in ArachisMine.</li>
+<li>No Plant-Registration or cultivar-release paper naming a salt-tolerant peanut line was found in the searches I ran (a registration search returned only unrelated lines).</li>
+<li>Not read: Wang et al. 2025 <em>Acta Agron. Sin.</em> (331 peanut accessions screened at seedling stage; doi:10.3724/sp.j.1006.2026.55044) and Xu et al. 2023 <em>Acta Agron. Sin.</em> (Huayu 25 tolerant vs Huayu 20 sensitive; doi:10.3724/sp.j.1006.2023.24242). These name salt-tolerant germplasm and are worth a follow-up read.</li>
+<li>Not read: Pandey et al. 2024 SSRN preprint on peanut root DNA-methylation response to salt.</li>
+</ul>
+<h2 id="suggested-next-steps">7. Suggested next steps</h2>
+<ol type="1">
+<li>Pull the supplementary tables of Zou 2025 (S4, S7) and the genotypes of GWP331/GWP161 at each lead SNP.</li>
+<li>Read the two Chinese-language-journal screening papers (section 6) for named tolerant lines.</li>
+<li>Cross-check the 17 Zou genes and the three Zhang genes against ArachisMine gene pages and the NHX/PP2C candidates by Tifrunner gnm2 IDs.</li>
+<li>Run <code>verify_ids</code> on all DOIs listed here before external use.</li>
+</ol>
+<h2 id="references">8. References</h2>
+<ol type="1">
+<li>Zou K, Kang YJ, Ha B-K, Kim KD, et al. Genome-wide association and RNA-seq analyses reveal genes linked to salt stress in peanut. <em>Front Plant Sci</em> 2025. doi:10.3389/fpls.2025.1699469</li>
+<li>Zhang X, Wang G, Zhou X, Cai Y, et al. GWAS and haplotype analysis uncover candidate loci conferring salt tolerance at the germination stage in peanut. <em>Research Square</em> 2026 (preprint). doi:10.21203/rs.3.rs-11954291/v1</li>
+<li>Wang W, Zhou M, Xu S, Huang Z, et al. Peanut 9-cis-epoxycarotenoid dioxygenase enhances salt and drought stress tolerance by regulating ROS homeostasis. <em>Plants</em> 2025;14:1741. doi:10.3390/plants14121741</li>
+<li>Tang Y, Li X, Wang W, Zhou M, et al. AhIRX7, a novel glycosyltransferases gene, confers salt and drought tolerance in transgenic peanut. <em>BMC Plant Biol</em> 2026. doi:10.1186/s12870-026-09515-5</li>
+<li>Li Z, Dai H, Khan MHU, Kong X, et al. The glutathione-related metabolism and the AhGST23 gene mediate drought and salt stresses tolerance in peanut. <em>BMC Plant Biol</em> 2026. doi:10.1186/s12870-026-08491-0</li>
+<li>Zhang M, Wang W, Wang W, Wang X, et al. Genome-wide analysis of the DUF1664 family genes in peanut and functional validation of AhDUF1664-1A. <em>Plants</em> 2026;15:1080. doi:10.3390/plants15071080</li>
+<li>Wu Z, Luo L, Wan Y, Liu F. Genome-wide characterization of the PP2C gene family in peanut and identification of candidate genes involved in salinity-stress response. <em>Front Plant Sci</em> 2023;14:1093913. doi:10.3389/fpls.2023.1093913</li>
+<li>Zhao X, Cui D, Chen N, Jiang X, et al. Genome-wide identification and salt stress-induced expression analysis of the NHX gene family in peanut. <em>BMC Plant Biol</em> 2026. doi:10.1186/s12870-026-09009-4</li>
+<li>Zhou Y, Xie Q, Liang Z, Chen T, et al. Genome-wide identification and gene expression analysis of AhNHXs in peanut. <em>BMC Plant Biol</em> 2026. doi:10.1186/s12870-026-08590-y</li>
+<li>Wang F, Miao H, Zhang S, Hu X, et al. Weighted gene co-expression network analysis reveals hub genes regulating response to salt stress in peanut. <em>BMC Plant Biol</em> 2024. doi:10.1186/s12870-024-05145-x</li>
+<li>Zhang N, Bai B, Zuo S, Zhang H, et al. Comparative physiological and co-expression network analysis reveals potential hub genes and adaptive mechanisms responsive to NaCl stress in peanut. <em>BMC Plant Biol</em> 2025. doi:10.1186/s12870-025-06311-5</li>
+<li>Yao X, Zhao C, Li Y, Cao M, et al. Anatomical, physiological and transcriptomic insights into salt tolerance in two peanut lines with different oil contents. <em>Plants</em> 2026;15:1193. doi:10.3390/plants15081193</li>
+<li>Xing J, Wang B, Jia K, Wan S, et al. Isolation of <em>Arachis hypogaea</em> Na⁺/H⁺ antiporter and its expression analysis under salt stress. <em>Afr J Biotechnol</em> 2011. doi:10.5897/ajb11.1627</li>
+<li>Zhang W, Meng J, Xing J, Yang S, et al. The K⁺/H⁺ antiporter AhNHX1 improved tobacco tolerance to NaCl stress by enhancing K⁺ retention. <em>J Plant Biol</em> 2017. doi:10.1007/s12374-016-0905-7</li>
+<li>Banavath JN, Chakradhar T, Pandit V, Konduru S, et al. Stress inducible overexpression of AtHDG11 leads to improved drought and salt stress tolerance in peanut. <em>Front Chem</em> 2018. doi:10.3389/fchem.2018.00034</li>
+</ol>

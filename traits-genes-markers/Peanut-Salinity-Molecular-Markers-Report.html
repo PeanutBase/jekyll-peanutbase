@@ -1,0 +1,604 @@
+<h1 id="peanut-arachis-hypogaea-l.-salinity-tolerance-molecular-markers-for-marker-assisted-selection-mas">Peanut (<em>Arachis hypogaea</em> L.) salinity tolerance: molecular markers for marker-assisted selection (MAS)</h1>
+<p>Report date: 2026-12-20.</p>
+<h2 id="bottom-line">1. Bottom line</h2>
+<ul>
+<li><strong>Exactly one salinity-linked peanut marker with a published, usable primer set exists in the literature I could access</strong>: the KASP assay for SNP <strong>AX-147250101</strong> (Zou et al. 2025). Its full primer set is given in section 3.</li>
+<li><strong>Two further GWAS SNPs (AX-176794398, AX-176801457)</strong> were nominated for MAS by the same paper, but <strong>no assay or primers were published</strong>. I extracted their genomic flanking sequence to help you design assays (section 4).</li>
+<li><strong>No SSR, InDel or CAPS markers for peanut salinity tolerance, no bi-parental salinity QTL, and no released cultivar selected with these markers were found.</strong> ArachisMine (Legumista) holds no salinity QTL or GWAS records. A 2026 preprint proposes haplotype-specific KASP assays but did not build them.</li>
+<li><strong>Status:</strong> AX-147250101 was validated on a small set of extreme accessions only. It has not been tested in segregating breeding populations, across environments, or against yield under salinity. Treat it as a screening tool, not a proven MAS marker.</li>
+</ul>
+<h2 id="marker-summary">2. Marker summary</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Marker</th>
+<th>Type</th>
+<th>Trait</th>
+<th>Chromosome (Tifrunner gnm1)</th>
+<th>Primers published?</th>
+<th>Tolerant allele</th>
+<th>Susceptible allele</th>
+<th>Evidence level</th>
+<th>Reference</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><strong>AX-147250101</strong></td>
+<td>KASP (SNP A/G)</td>
+<td>Proline content under salt</td>
+<td>Arahy.15:120,905,368 (derived, section 3.2)</td>
+<td><strong>Yes (full)</strong></td>
+<td><strong>G</strong> (GG)</td>
+<td><strong>A</strong> (AA)</td>
+<td>GWAS + KASP check on extreme accessions</td>
+<td>Zou 2025</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>AX-176794398</td>
+<td>SNP (T/G), Axiom array</td>
+<td>Na⁺ content</td>
+<td>Arahy.01:110,100,194-110,100,264 (probe)</td>
+<td>No</td>
+<td><strong>T</strong> (TT)</td>
+<td>G (GG)</td>
+<td>GWAS + 10 vs 10 extreme accessions</td>
+<td>Zou 2025</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>AX-176801457</td>
+<td>SNP (A/G), Axiom array</td>
+<td>Na⁺ content</td>
+<td>Arahy.01:112,040,509-112,040,579 (probe)</td>
+<td>No</td>
+<td><strong>A</strong> (AA)</td>
+<td>G (GG)</td>
+<td>GWAS + 10 vs 10 extreme accessions</td>
+<td>Zou 2025</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>AX-147227883</td>
+<td>SNP (A/G), nonsynonymous</td>
+<td>Germination under salt</td>
+<td>not in ArachisMine</td>
+<td>No</td>
+<td><strong>G</strong> (GG), per text; verify</td>
+<td>A</td>
+<td>GWAS (suggestive) + haplotype; <strong>preprint</strong></td>
+<td>Zhang 2026 preprint</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>AX-147237896</td>
+<td>SNP (C/T), intronic</td>
+<td>Germination under salt</td>
+<td>not checked</td>
+<td>No</td>
+<td><strong>T</strong> (TT), per text; verify</td>
+<td>C</td>
+<td>GWAS (suggestive); <strong>preprint</strong></td>
+<td>Zhang 2026 preprint</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>AX-176823991</td>
+<td>SNP</td>
+<td>Germination under salt</td>
+<td>not checked</td>
+<td>No</td>
+<td><strong>A</strong> (AA, n=11)</td>
+<td>G (GG, n=171)</td>
+<td>GWAS (suggestive); <strong>preprint</strong></td>
+<td>Zhang 2026 preprint</td>
+</tr>
+</tbody>
+</table>
+<h2 id="marker-1-in-full-kasp-ax-147250101">3. Marker 1 in full: KASP AX-147250101</h2>
+<h3 id="primer-information-as-published">3.1 Primer information (as published)</h3>
+<p>Source: Zou et al. 2025, Methods 2.5, p. 5. doi:10.3389/fpls.2025.1699469.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Role</th>
+<th>Label in paper</th>
+<th>Sequence (5’→3’) as printed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Allele-specific forward 1</td>
+<td>FAM</td>
+<td><code>TGTGTCATAAGGAGCCATCAAGAGTT</code></td>
+</tr>
+<tr class="even">
+<td>Allele-specific forward 2</td>
+<td>HEX</td>
+<td><code>TGTCATAAGGAGCCATCAAGAGTC</code></td>
+</tr>
+<tr class="odd">
+<td>Common reverse</td>
+<td>none</td>
+<td><code>GTCGCCCTGATATGCAAGCATAGTT</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Notes on the printed sequences</strong> - The paper says the allele-specific primers carry FAM and HEX “tails”, but the printed sequences contain <strong>no tail sequences</strong>. If you order from a KASP vendor, the vendor adds its own standard tails; I did not verify which tails were used by the authors. - The two allele-specific primers differ in length (26 nt vs 24 nt). My alignment (section 3.2) shows the longer FAM primer simply starts 2 nt further 5’ on the same genomic sequence, so this is real genomic sequence and not a typo. The designing service was not named, so the exact production oligos are not known. - Assay design was done by a service provider following Biosearch Technologies guidelines (paper, p. 5).</p>
+<h3 id="primer-to-genome-check-done-here-not-in-the-paper">3.2 Primer-to-genome check (done here, not in the paper)</h3>
+<p>I streamed the Tifrunner gnm1 genome from the Legumista/LIS Data Store for the 71-bp probe interval of AX-147250101 reported by ArachisMine (<code>Arahy.15:120905333-120905403</code>) and 50 bp either side. Plus-strand sequence of <code>Arahy.15:120905283-120905453</code>, with my annotation:</p>
+<pre><code>TATAACTCCAGAAGACTCGATGTAATACCTGAATATCAGTTACTAAGTCGTCGCCCTGATATGCAAGCAT
+AGTTTCAAAATGCACGACTCTTGATGGCTCCTTATGACACATGACCACAAACCATATGGGCAAAGCTTCA
+TACGATACTTCCCAACCTCCGAATATTTTTT</code></pre>
+<ul>
+<li><strong>Common primer</strong> <code>GTCGCCCTGATATGCAAGCATAGTT</code> matches the plus strand exactly, at <code>Arahy.15:120,905,332-120,905,356</code>. It therefore anneals to the minus strand and runs toward the SNP.</li>
+<li><strong>Allele primers</strong> are reverse complements of the plus strand downstream of the SNP (<code>...GACTCTTGATGGCTCCTTATGACACA</code>), so they anneal on the plus strand and run toward the common primer.</li>
+<li>The SNP is the plus-strand base <code>G</code> in <code>CAC[G]ACTC</code>, at <strong><code>Arahy.15:120,905,368</code></strong> (gnm1), which is also the exact centre of the 71-bp array probe interval.</li>
+<li>The primer ending <code>...GAGTC</code> (<strong>HEX</strong> in the paper) has a 3’ C that pairs with plus-strand <strong>G</strong>. The primer ending <code>...GAGTT</code> (<strong>FAM</strong>) has a 3’ T that pairs with plus-strand <strong>A</strong>.</li>
+<li><strong>Tifrunner reference carries G</strong> at this site.</li>
+<li>Expected amplicon: about 60 bp (HEX primer) or 62 bp (FAM primer), computed by me from the alignment; not stated in the paper.</li>
+</ul>
+<p><strong>Resulting allele-calling table (derived by me from the alignment plus the paper’s genotype labels; please confirm on a real plate with known controls)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Fluorescence</th>
+<th>Allele</th>
+<th>Paper’s label (Fig. 5C / Fig. 8)</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>HEX</td>
+<td>G</td>
+<td>GG = salt-tolerant</td>
+<td>higher proline; <strong>favourable</strong></td>
+</tr>
+<tr class="even">
+<td>FAM</td>
+<td>A</td>
+<td>AA = salt-susceptible</td>
+<td>lower proline</td>
+</tr>
+<tr class="odd">
+<td>both</td>
+<td>G/A</td>
+<td>heterozygous</td>
+<td>not characterised in the paper</td>
+</tr>
+<tr class="even">
+<td>none</td>
+<td>missing</td>
+<td>missing</td>
+<td>repeat</td>
+</tr>
+</tbody>
+</table>
+<h3 id="where-the-snp-is">3.3 Where the SNP is</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Paper’s Table 1 position</td>
+<td><code>Araip.B05</code> 111,647,407 bp (reference taken from PeanutBase; coordinate system not stated)</td>
+</tr>
+<tr class="even">
+<td>ArachisMine position</td>
+<td><code>arahy.Tifrunner.gnm1.Arahy.15</code> 120,905,333-120,905,403 (71-bp probe)</td>
+</tr>
+<tr class="odd">
+<td>Derived SNP position (this report)</td>
+<td><code>Arahy.15:120,905,368</code> (gnm1)</td>
+</tr>
+<tr class="even">
+<td>Nearest candidate gene (paper’s Table 2)</td>
+<td>LOC112750538, allene oxide cyclase, chloroplastic, <code>Arahy.15:120,856,002-120,858,287</code> (about 47 kb away; <strong>the SNP is not inside this gene</strong>)</td>
+</tr>
+<tr class="odd">
+<td>LD context</td>
+<td>average LD decay about 150 kb at r² = 0.1 in the 295-genotype panel</td>
+</tr>
+</tbody>
+</table>
+<p>The paper’s Table 1 coordinate and the gnm1 coordinate differ by about 9 Mb for the same marker, which means they are on different assemblies/coordinate systems. <strong>Use the gnm1 value above when working with Tifrunner gnm1 data.</strong> Convert coordinates before comparing with other assemblies.</p>
+<h3 id="genotype-to-phenotype-evidence">3.4 Genotype-to-phenotype evidence</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Panel / trait</td>
+<td>295 genotypes; root proline change under salt</td>
+</tr>
+<tr class="even">
+<td>Association</td>
+<td>GWAS p = 3.89×10⁻⁵ (paper’s Table 1; it is above the Bonferroni line 4.74×10⁻⁶ quoted in the text, so this SNP is below the paper’s own stated threshold, see caution below)</td>
+</tr>
+<tr class="odd">
+<td>Allele effect</td>
+<td>GG: higher proline = tolerant; AA: lower proline = susceptible (Fig. 5C)</td>
+</tr>
+<tr class="even">
+<td>KASP validation</td>
+<td>lowest-proline group: 6.7% homozygous resistant, 93.3% homozygous susceptible. Highest-proline group: 96.7% homozygous resistant, 3.3% homozygous susceptible</td>
+</tr>
+<tr class="odd">
+<td>Group size</td>
+<td>percentages are consistent with 30 accessions per group (for example 29/30 = 96.7%). The Methods say “30 genotypes” with the highest and lowest <em>sodium</em> content, while the Results describe <em>proline</em> groups. This inconsistency should be checked in Supplementary Table S7</td>
+</tr>
+<tr class="even">
+<td>Authors’ conclusion</td>
+<td>can be used to identify salt-tolerant peanut varieties</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Quote (p. 11):</strong> “the AX-147250101 KASP marker can effectively differentiate proline content among peanut accessions”.</p>
+<p><strong>Cautions you should weigh before using it</strong> 1. <strong>Threshold.</strong> The paper’s significance threshold is 4.74×10⁻⁶, yet all listed SNPs have p of about 10⁻⁵ to 10⁻⁸ (Table 1), and AX-147250101 (3.89×10⁻⁵) is among the weakest. The text still calls them “significant”. 2. <strong>Proline is an indirect proxy.</strong> The tolerance link is through proline content, and the candidate gene near the SNP (LOC112750538) did <strong>not</strong> differ in expression between the tolerant and sensitive genotypes. This is not evidence of causality. 3. <strong>Extreme-pair validation only.</strong> No segregating population, no field yield under salinity, no second environment. 4. <strong>Heterozygotes</strong> and intermediate phenotypes were not characterised.</p>
+<h3 id="kasp-reaction-conditions-as-printed-p.-5">3.5 KASP reaction conditions (as printed; p. 5)</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Reaction volume</td>
+<td>10 µL</td>
+</tr>
+<tr class="even">
+<td>Master mix</td>
+<td>5 µL KASP master mix (2×)</td>
+</tr>
+<tr class="odd">
+<td>Template</td>
+<td>50 ng genomic DNA</td>
+</tr>
+<tr class="even">
+<td>Allele-specific primer mix</td>
+<td>printed as “0.14 mM”; almost certainly 0.14 µM or a stock-dilution error. <strong>Confirm with your vendor’s standard assay-mix recipe</strong>, which is normally diluted from 100 µM stocks</td>
+</tr>
+<tr class="odd">
+<td>Thermal profile</td>
+<td>initial denaturation at 94 °C, then cycling; the printed text is truncated after “94 °C for 15”. I did not recover the remaining cycling conditions. Use your vendor’s standard KASP touchdown protocol and verify on controls</td>
+</tr>
+<tr class="even">
+<td>Detection</td>
+<td>QuantStudio 1 Real-Time PCR System; calls with QuantStudio Design &amp; Analysis v1.5.1</td>
+</tr>
+</tbody>
+</table>
+<h2 id="markers-2-and-3-snps-selected-for-mas-but-with-no-published-assay">4. Markers 2 and 3: SNPs selected for MAS but with no published assay</h2>
+<p>Zou et al. (p. 6) selected three SNPs as “candidates for marker-assisted selection”: AX-176794398, AX-176801457 and AX-147250101. Only the last one was converted into a KASP assay.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Marker</th>
+<th>Alleles (paper’s Fig. 5)</th>
+<th>Trait</th>
+<th>gnm1 probe interval (ArachisMine)</th>
+<th>Nearest paper candidate genes (Table 2)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>AX-176794398</td>
+<td><strong>TT tolerant</strong>, GG susceptible</td>
+<td>root Na⁺ content</td>
+<td><code>Arahy.01:110,100,194-110,100,264</code></td>
+<td>LOC112709782 (UDP-glucose 6-dehydrogenase 3), LOC112709906 (LRR receptor-like kinase); about 0.26-0.41 Mb away in the paper’s coordinates</td>
+</tr>
+<tr class="even">
+<td>AX-176801457</td>
+<td><strong>AA tolerant</strong>, GG susceptible</td>
+<td>root Na⁺ content</td>
+<td><code>Arahy.01:112,040,509-112,040,579</code></td>
+<td>LOC112710495 (P5C dehydrogenase), LOC112710599, LOC112710672 (BRUTUS-like); about 0.16-0.33 Mb away in the paper’s coordinates</td>
+</tr>
+</tbody>
+</table>
+<p>Both effects were significant at p &lt; 0.001 in t-tests between 10 highest and 10 lowest accessions (Fig. 5).</p>
+<p><strong>Genomic flanking sequence (Tifrunner gnm1, 71-bp Axiom probe interval; for assay design)</strong></p>
+<pre><code>AX-176794398  Arahy.01:110100194-110100264
+GCCTCTTCCATCTCCTCCTCCCTTGCCGCCAGCATTGTGTCAGTCCTGGAGCAGCTGCCTTCCCCCAAAAG
+
+AX-176801457  Arahy.01:112040509-112040579
+TTCAAAATAATATAAAATTTGCTATAGTTTCTTGGTGTTTAAATGACGCGCACGTGTCACCCATGCATGCA</code></pre>
+<p><strong>Do not assume the SNP position or strand from these sequences alone.</strong> The SNP should sit at the centre of the interval (base 36). For AX-176794398 the centre base is <code>T</code>, which fits the T/G alleles. For AX-176801457 the centre base is <code>T</code>, which does <strong>not</strong> fit A/G on the plus strand, so either the SNP is on the opposite strand (T/C on plus) or the centre assumption is wrong. Confirm the exact variant and strand from the Axiom_Arachis array annotation (PeanutBase) before ordering any assay. These two markers have no primers in the literature.</p>
+<h2 id="other-gwas-snps-from-zou-et-al.-2025-no-assay-position-data-only">5. Other GWAS SNPs from Zou et al. 2025 (no assay; position data only)</h2>
+<p>Paper’s Table 1 coordinates are on an unstated assembly; the gnm1 positions are from ArachisMine.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Trait</th>
+<th>SNP</th>
+<th>Paper’s chromosome:position</th>
+<th>Paper’s p-value</th>
+<th>gnm1 probe (ArachisMine)</th>
+<th>Linked candidate (Table 2)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>LSS</td>
+<td>AX-177641536</td>
+<td>Araip.B09:139,967,796</td>
+<td>8.40×10⁻⁸</td>
+<td>Arahy.19:151,146,968-151,147,038</td>
+<td>LOC112777181, LOC112777442</td>
+</tr>
+<tr class="even">
+<td>LSS</td>
+<td>AX-176807340</td>
+<td>Aradu.A05:104,179,970</td>
+<td>1.00×10⁻⁵</td>
+<td>not found</td>
+<td>LOC112800558, LOC112800595</td>
+</tr>
+<tr class="odd">
+<td>LSS</td>
+<td>AX-176820297</td>
+<td>Araip.B05:118,278,277</td>
+<td>3.43×10⁻⁵</td>
+<td>Arahy.15:128,030,645-128,030,715</td>
+<td>LOC112750632</td>
+</tr>
+<tr class="even">
+<td>Na⁺</td>
+<td>AX-176791320</td>
+<td>Araip.B05:134,608,088</td>
+<td>1.36×10⁻⁵</td>
+<td>Arahy.15:145,179,166-145,179,236</td>
+<td>none listed</td>
+</tr>
+<tr class="odd">
+<td>Na⁺</td>
+<td>AX-176794398</td>
+<td>Aradu.A01:104,994,690</td>
+<td>1.98×10⁻⁵</td>
+<td>Arahy.01:110,100,194-110,100,264</td>
+<td>LOC112709782, LOC112709906</td>
+</tr>
+<tr class="even">
+<td>Na⁺</td>
+<td>AX-176816867</td>
+<td>Araip.B04:102,685,702</td>
+<td>2.65×10⁻⁵</td>
+<td>not found</td>
+<td>LOC112797053, LOC112797068</td>
+</tr>
+<tr class="odd">
+<td>Na⁺</td>
+<td>AX-176806272</td>
+<td>Araip.B03:93,368,121</td>
+<td>3.67×10⁻⁵</td>
+<td>not found</td>
+<td>LOC112755811, LOC112755817, LOC112755872</td>
+</tr>
+<tr class="even">
+<td>Na⁺</td>
+<td>AX-176801457</td>
+<td>Aradu.A01:77,900,866</td>
+<td>4.06×10⁻⁵</td>
+<td>Arahy.01:112,040,509-112,040,579</td>
+<td>LOC112710495, LOC112710599, LOC112710672</td>
+</tr>
+<tr class="odd">
+<td>Proline</td>
+<td>AX-176813560</td>
+<td>Aradu.A03:14,798,368</td>
+<td>1.52×10⁻⁵</td>
+<td>Arahy.03:14,520,485-14,520,555</td>
+<td>LOC112789620</td>
+</tr>
+<tr class="even">
+<td>Proline</td>
+<td>AX-147250101</td>
+<td>Araip.B05:111,647,407</td>
+<td>3.89×10⁻⁵</td>
+<td>Arahy.15:120,905,333-120,905,403</td>
+<td>LOC112750538</td>
+</tr>
+</tbody>
+</table>
+<p>For the proximity of SNPs to genes: the LSS SNP AX-176820297 lies about 11 kb from LOC112750632 on gnm1. The LSS SNP AX-177641536 lies about 0.9 Mb from its two Table 2 genes, which is beyond the paper’s ±500 kb window, so the coordinates used for the gene list probably differ from gnm1 at this locus. Verify before any fine-mapping.</p>
+<p>Only three of the ten loci were checked on extreme accessions. The remaining seven SNPs are statistically listed but untested for MAS.</p>
+<h2 id="markers-from-the-2026-preprint-not-peer-reviewed">6. Markers from the 2026 preprint (not peer reviewed)</h2>
+<p>Source: Zhang et al., Research Square, doi:10.21203/rs.3.rs-11954291/v1. Panel of 183 accessions; suggestive threshold (−log10 P ≥ 3); 26 loci; SNPs from the Axiom_Arachis array.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Gene (marker)</th>
+<th>Variant</th>
+<th>Favourable genotype (per text)</th>
+<th>Effect shown</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Arahy.4FQ0JS (AX-147227883)</td>
+<td>A/G, nonsynonymous (Ser/Asn)</td>
+<td>GG higher in all six germination traits</td>
+<td>medians for GR/GP/GI/RGR/RGP/D reported (e.g. 57.8% vs 28.9% for GR); the extracted text lists the genotypes as “AA and GG”, so <strong>check Fig. 3 for which group has the higher median</strong></td>
+</tr>
+<tr class="even">
+<td>Arahy.6QNX53 (AX-176823991)</td>
+<td>SNP</td>
+<td>AA</td>
+<td>GR 76.36% (AA, n=11) vs 35.24% (GG, n=171), P = 6.47×10⁻⁶</td>
+</tr>
+<tr class="odd">
+<td>Arahy.706G3K (AX-147237896)</td>
+<td>C/T, intronic</td>
+<td>TT per text (Table 3 lists CC n=130, TT n=47)</td>
+<td>higher for all six traits; <strong>text and table order differ, verify</strong></td>
+</tr>
+<tr class="even">
+<td>Arahy.TT6QCG (AX-176804019)</td>
+<td>SNP</td>
+<td>TT</td>
+<td>higher for all six traits</td>
+</tr>
+<tr class="odd">
+<td>Arahy.DG1RWB (AX-177643179)</td>
+<td>A/G, upstream</td>
+<td>GG</td>
+<td>higher for all six traits</td>
+</tr>
+<tr class="even">
+<td>Arahy.EL94R1</td>
+<td>SNP 4,879 bp downstream of stop codon</td>
+<td>CC variant vs TT reference</td>
+<td>significant for GR, GP, GI and D value</td>
+</tr>
+<tr class="odd">
+<td>Arahy.SDDU5A</td>
+<td>promoter SNP −1,493 bp</td>
+<td>TT variant vs CC reference</td>
+<td>GI and GP differ; favourable haplotype not shared by either cultivar tested</td>
+</tr>
+</tbody>
+</table>
+<p>Germination traits: GR germination rate; GP germination potential; GI germination index; RGR relative germination rate; RGP relative germination potential; D value, a composite score.</p>
+<p><strong>Quote (p. 4):</strong> the loci “are suggestive and require independent validation before deployment in breeding”.</p>
+<p><strong>Important:</strong> the cultivar pair (tolerant <strong>Quanhua10</strong>, sensitive <strong>Guihua37</strong>) is reported to share the <em>same non-favourable</em> haplotype at Arahy.SDDU5A, so that marker does not explain their difference. No primer sequences for genotyping these SNPs are given; the qRT-PCR primer list is in the preprint’s Additional file 1, Table S2, which I could not open.</p>
+<h2 id="reference-gene-primers-not-selection-markers-but-useful-for-expression-checks">7. Reference-gene primers (not selection markers, but useful for expression checks)</h2>
+<p>Zou et al. 2025 (p. 4) normalised qRT-PCR to peanut actin:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Primer</th>
+<th>Sequence (5’→3’)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Actin forward</td>
+<td><code>TACCAGATGGACAGGTTATCACAAT</code></td>
+</tr>
+<tr class="even">
+<td>Actin reverse</td>
+<td><code>TGGAACCACCACTCAAGACAAT</code></td>
+</tr>
+</tbody>
+</table>
+<p>Target-gene qRT-PCR primers for the seven candidate genes were designed with NCBI Primer-BLAST and are in the paper’s supplementary material, which I did not open.</p>
+<h2 id="lines-carrying-the-better-alleles">8. Lines carrying the better alleles</h2>
+<p>I could not identify named lines that carry the favourable marker alleles, because the supplementary genotype tables were not accessible to me.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>What is known</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Zou 2025 contrasting pair</td>
+<td><strong>GWP331</strong> (salt-tolerant) and <strong>GWP161</strong> (salt-sensitive) used for RNA-seq. Their genotypes at the three MAS SNPs are not given in the text</td>
+</tr>
+<tr class="even">
+<td>Zou 2025 KASP validation groups</td>
+<td>30 accessions per extreme group; names and genotypes are in Supplementary Table S7 (not accessed)</td>
+</tr>
+<tr class="odd">
+<td>Zhang 2026 preprint</td>
+<td><strong>Quanhua10</strong> (tolerant) and <strong>Guihua 37</strong> (sensitive); haplotype at Arahy.4FQ0JS was not stated in the text read</td>
+</tr>
+<tr class="even">
+<td>Other phenotypically defined tolerant lines (no marker genotypes)</td>
+<td>Yuhua18 and Huayu9510 (tolerant) vs Fenhua8 and Puhua76 (sensitive), Wang 2024; NH5 (tolerant) vs FH23 (sensitive), Zhang 2025; HY33 (tolerant) vs HY9115 (sensitive), Zhao 2026; high-oil mutant line HO vs parent HY20, Yao 2026; mutant M24 vs Huayu20, Wang 2025</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Practical consequence:</strong> before using AX-147250101 in a cross, genotype your own parents with the KASP assay and confirm that the tolerant parent is GG (HEX-allele) and that your donor shows the expected salinity phenotype. A line described as “tolerant” in a transcriptome paper has not been shown to carry the G allele.</p>
+<h2 id="how-to-reuse-the-kasp-assay-suggested-workflow">9. How to reuse the KASP assay (suggested workflow)</h2>
+<ol type="1">
+<li>Order the three oligos in section 3.1 as a KASP assay mix from your vendor (the vendor adds its standard FAM/HEX tails). Alternatively, give the vendor the SNP name AX-147250101 and the 171-bp region in section 3.2, with the SNP at <code>Arahy.15:120,905,368</code>.</li>
+<li>Run known controls: a homozygous <strong>G</strong> line (for example Tifrunner reference, if its own DNA confirms G), a homozygous <strong>A</strong> line, and a heterozygote or mixed DNA, plus no-template controls.</li>
+<li>Genotype parents first; choose crosses where the tolerant parent is GG and the recurrent parent is AA, or reverse for a susceptible donor.</li>
+<li>Score F₂ or BC plants, then <strong>phenotype a subset for salt response</strong> (Na⁺ content, proline, leaf scorch score, 200 mM NaCl hydroponics) to confirm that the marker segregates with tolerance in your own background. This step is essential: the published validation is on extreme accessions only.</li>
+<li>If the marker does not predict phenotype in your cross, do not use it for background selection. Consider the other SNPs in section 5 or map your own QTL.</li>
+</ol>
+<h2 id="gaps-and-caveats">10. Gaps and caveats</h2>
+<ul>
+<li>ArachisMine returned no salinity QTL or GWAS records; the QTL traits there are disease, oil-quality, seed and pest traits.</li>
+<li>No salinity SSR, CAPS, InDel or SSR-association peanut papers were retrieved by the search tools. The searches were limited to what OpenAlex, Crossref and Europe PMC index and the full text I could open; a regional or non-indexed breeding report could exist.</li>
+<li>Supplementary tables (Zou S4, S7; Zhang S2) and the Axiom_Arachis array annotation (flank sequences, strand, allele orientation) were <strong>not accessed</strong>; they are the best next source for further primer design.</li>
+<li>The two <em>Acta Agronomica Sinica</em> papers listed in the genes report (331-accession screen; Huayu 25 vs Huayu 20) may name salt-tolerant germplasm; not read.</li>
+<li>Per the organisation’s rules, no sequence data from NCGR systems was used; the genomic sequence came from the public LIS Data Store.</li>
+</ul>
+<h2 id="references">11. References</h2>
+<ol type="1">
+<li>Zou K, Kang YJ, Ha B-K, Kim KD, et al. Genome-wide association and RNA-seq analyses reveal genes linked to salt stress in peanut (<em>Arachis hypogaea</em> L.). <em>Front Plant Sci</em> 2025. doi:10.3389/fpls.2025.1699469 (PMCID PMC12695741). <strong>Source of the KASP primers, SNP table and allele effects.</strong></li>
+<li>Zhang X, Wang G, Zhou X, Cai Y, et al. Genome-wide association study and haplotype analysis uncover candidate loci conferring salt tolerance at the germination stage in peanut. <em>Research Square</em> 2026 (preprint, not peer reviewed). doi:10.21203/rs.3.rs-11954291/v1</li>
+<li>Wang F, Miao H, Zhang S, Hu X, et al. WGCNA reveals hub genes regulating response to salt stress in peanut. <em>BMC Plant Biol</em> 2024. doi:10.1186/s12870-024-05145-x</li>
+<li>Zhang N, Bai B, Zuo S, Zhang H, et al. Comparative physiological and co-expression network analysis reveals potential hub genes responsive to NaCl stress in peanut. <em>BMC Plant Biol</em> 2025. doi:10.1186/s12870-025-06311-5</li>
+<li>Zhao X, Cui D, Chen N, Jiang X, et al. NHX gene family in peanut. <em>BMC Plant Biol</em> 2026. doi:10.1186/s12870-026-09009-4</li>
+<li>Yao X, Zhao C, Li Y, Cao M, et al. Salt tolerance in two peanut lines with different oil contents. <em>Plants</em> 2026;15:1193. doi:10.3390/plants15081193</li>
+<li>Wang W, Zhou M, Xu S, Huang Z, et al. AhNCED4 and salt/drought tolerance. <em>Plants</em> 2025;14:1741. doi:10.3390/plants14121741</li>
+<li>Tifrunner genome assembly gnm1 (Bertioli et al. 2019, <em>Nat Genet</em>, doi:10.1038/s41588-019-0405-z), accessed via the LIS Data Store: <code>Arachis/hypogaea/genomes/Tifrunner.gnm1.KYV3</code>. Marker positions: ArachisMine via Legumista MCP, 2026-12-20.</li>
+</ol>
