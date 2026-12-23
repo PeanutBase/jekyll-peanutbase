@@ -32,4 +32,11 @@
   trait_filename: "PeanutLeafSpotResistanceGenes.html"
   marker_contents_date: 2025-06-11
   marker_filename: "PeanutLeafSpotResistanceMarkers.html"
+-
+  category: "Traits-Genes-Markers"
+  name: "Salinity tolerance"
+  trait_contents_date: 2026-12-20
+  trait_filename: "Peanut-Salinity-Genes-and-Candidate-Genes-Report.html"
+  marker_contents_date: 2026-12-20
+  marker_filename: "Peanut-Salinity-Molecular-Markers-Report.html"
 
